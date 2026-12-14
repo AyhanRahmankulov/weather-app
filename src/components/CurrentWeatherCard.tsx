@@ -10,7 +10,7 @@ interface Props {
 
 export function CurrentWeatherCard({ city, weather, isFavorite, onToggleFavorite }: Props) {
   const { label, icon } = describeWeather(weather.weatherCode, weather.isDay);
-  const time = new Date(weather.time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  const time = new Date(weather.time).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
 
   return (
     <section className="current">

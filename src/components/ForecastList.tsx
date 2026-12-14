@@ -20,7 +20,7 @@ export function ForecastList({ days }: Props) {
           const dayName =
             i === 0
               ? 'Today'
-              : new Date(day.date).toLocaleDateString([], { weekday: 'short', day: 'numeric' });
+              : new Date(day.date).toLocaleDateString('en-US', { weekday: 'short', day: 'numeric' });
           const left = ((day.min - weekMin) / span) * 100;
           const width = ((day.max - day.min) / span) * 100;
 
